@@ -1,0 +1,5 @@
+Queue simulations in the excel sheet
+python queue_simulations.py "https://dots.ele.tue.nl/api/v1/simulation" -i "simulations_example.xlsx" --username DotsUser --password <<DotsPassword>>
+
+List the status of simulations
+python queue_simulations.py "https://dots.ele.tue.nl/api/v1/simulation" --liststatus --username DotsUser --password <<DotsPassword>>
